@@ -1,0 +1,162 @@
+import { LegalStatute } from "../legalDatabase";
+
+export const trafficLawsStatutesData: LegalStatute[] = [
+  {
+    id: "mvo-sec-27",
+    actName: "Motor Vehicles Ordinance 1965",
+    actNameUr: "موٹر وہیکلز آرڈیننس ۱۹۶۵",
+    actNameRomanUr: "Motor Vehicles Ordinance 1965",
+    type: "traffic",
+    section: "Section 3 & 27 MVO",
+    sectionUr: "دفعہ 3 و 27 MVO",
+    sectionRomanUr: "Section 3 & 27 - Driving Licence Prohibition",
+    title: "Necessity for Driving Licence & Penalty for Driving Without Licence",
+    titleUr: "ڈرائیونگ لائسنس کی قانونی ضرورت اور بغیر لائسنس گاڑی چلانے کی سزا",
+    titleRomanUr: "Baghair Driving Licence Gari Chalane Ki Qanooni Saza",
+    parentSection: "services",
+    purpose: "To mandate valid driving licenses for operating motor vehicles on public roads and penalize unlicensed driving.",
+    purposeUr: "عوامی سڑکوں پر گاڑی چلانے کے لیے جائز ڈرائیونگ لائسنس لازمی قرار دینا اور بغیر لائسنس ڈرائیونگ پر جرمانہ عائد کرنا۔",
+    purposeRomanUr: "Sarak par gari chalane ke liye driving licence lazmi karna.",
+    legalText: "No person shall drive a motor vehicle in any public place unless he holds an effective driving licence authorizing him to drive the vehicle. Whoever drives a motor vehicle without a valid driving licence shall be punishable with imprisonment up to six months or fine up to Rs. 5,000 or both.",
+    legalTextUr: "کوئی بھی شخص سڑک پر موٹر گاڑی نہیں چلائے گا جب تک کہ اس کے پاس موثر ڈرائیونگ لائسنس موجود نہ ہو۔ بغیر لائسنس گاڑی چلانے والے کو چھ ماہ تک قید، یا ۵ ہزار روپے تک جرمانہ یا دونوں سزائیں دی جا سکتی ہیں۔",
+    description: "Statutory requirement to possess valid DLIMS driving license while driving. Penalizes unlicensed and underage driving.",
+    descriptionUr: "گاڑی چلاتے وقت درست ڈرائیونگ لائسنس اپنے پاس رکھنے کا قانون۔ بغیر لائسنس یا کمسن ڈرائیوروں کی سزا۔",
+    descriptionRomanUr: "DLIMS Driving Licence rakhna lazmi hai. Baghair licence fine aur saza.",
+    practicalImportance: "Electronic driving licenses (DLIMS app) are recognized by Traffic Wardens across Pakistan. Driving without a license invalidates auto insurance claims in accidents.",
+    practicalImportanceUr: "ڈیجیٹل لائسنس موبائل ایپ میں قابلِ قبول ہے۔ بغیر لائسنس حادثے کی صورت میں انشورنس کلیم خارج ہو جاتا ہے۔",
+    practicalImportanceRomanUr: "DLIMS app electronic license validity and insurance claim requirement.",
+    punishment: "Imprisonment up to 6 months, fine up to Rs. 5,000, or both.",
+    punishmentUr: "چھ ماہ تک قید، یا ۵ ہزار روپے تک جرمانہ، یا دونوں۔",
+    bailable: true,
+    cognizable: false,
+    compoundable: true,
+    keyPoints: [
+      "Digital DLIMS e-licence on smartphone is recognized as valid proof by Traffic Police.",
+      "Underage driving (under 18) results in impounding of vehicle and fine on parents/guardians.",
+      "Challan is payable via e-pay online banking or post office."
+    ],
+    keyPointsUr: [
+      "موبائل فون پر ڈیجیٹل DLIMS لائسنس بھی ٹریفک پولیس تسلیم کرتی ہے۔",
+      "۱۸ سال سے کم عمر ڈرائیونگ پر گاڑی کی ضبطی اور والدین پر جرمانہ ہو سکتا ہے۔",
+      "چالان ای پے (e-pay) آن لائن بینکنگ سے ادا کیا جا سکتا ہے۔"
+    ],
+    relatedSections: ["mvo-sec-99", "nhso-2000-sec-45"],
+    relatedGuides: ["services-licence", "services-traffic"],
+    officialSourceReference: "Motor Vehicles Ordinance 1965, Section 3 & Section 27 (Amended fine schedules 2023).",
+    applicableScope: "Whole of Pakistan (City Roads & Highways)",
+    applicableScopeUr: "پورا پاکستان (شہری سڑکیں و شاہراہیں)",
+    version: "2026.1",
+    lastVerified: "2026-03-01",
+    lastUpdated: "2026-03-01",
+    keywords: [
+      "mvo section 27 driving license", "driving without licence fine pakistan", "dlims driving license online", "underage driving law pakistan", "challan without license",
+      "بغیر لائسنس ڈرائیونگ", "ڈرائیونگ لائسنس چالان", "dlims لائسنس", "کم عمر ڈرائیور سزا", "driving license fine"
+    ]
+  },
+
+  {
+    id: "mvo-sec-99",
+    actName: "Motor Vehicles Ordinance 1965",
+    actNameUr: "موٹر وہیکلز آرڈیننس ۱۹۶۵",
+    actNameRomanUr: "Motor Vehicles Ordinance 1965",
+    type: "traffic",
+    section: "Section 99 MVO",
+    sectionUr: "دفعہ 99 MVO",
+    sectionRomanUr: "Section 99 MVO - Reckless & Rash Driving",
+    title: "Reckless or Dangerous Driving (One-Wheeling & Over-Speeding)",
+    titleUr: "لاپرواہی، خطرناک ڈرائیونگ اور ون ویلنگ (One-Wheeling)",
+    titleRomanUr: "Laparwah Gari Chalana Aur One Wheeling Ki Saza",
+    parentSection: "police",
+    purpose: "To strictly penalize dangerous driving, street racing, and motorbike one-wheeling that endangers public safety.",
+    purposeUr: "عوامی زندگی کو خطرے میں ڈالنے والی خطرناک ڈرائیونگ، ریسنگ اور ون ویلنگ پر سخت قید اور جرمانہ عائد کرنا۔",
+    purposeRomanUr: "Khatarnak gari chalane aur motorbike one wheeling ki saza.",
+    legalText: "Whoever drives a motor vehicle at a speed or in a manner which is dangerous to human life or public safety shall be punishable with imprisonment which may extend to six months, or with fine up to ten thousand rupees, or both.",
+    legalTextUr: "جو کوئی تیز رفتار یا خطرناک انداز میں گاڑی چلائے جس سے انسانی زندگی یا عوامی حفاظت کو خطرہ لاحق ہو، اسے چھ ماہ تک قید، یا ۱۰ ہزار روپے تک جرمانہ یا دونوں سزائیں دی جائیں گی۔",
+    description: "Penalizes rash driving, stunt driving, and motorbike one-wheeling on highways and city roads.",
+    descriptionUr: "تیز رفتاری، خطرناک سٹنٹس اور ون ویلنگ کی قانونی سزا۔",
+    descriptionRomanUr: "Rash driving aur one wheeling par 6 mah qaid aur fine.",
+    practicalImportance: "Under recent provincial amendments, one-wheeling is registered directly as a non-bailable criminal offense resulting in impounding of vehicle.",
+    practicalImportanceUr: "ون ویلنگ اور خطرناک ریسنگ پر موقع پر موٹر سائیکل ضبط اور تھانے میں ایف آئی آر درج کی جاتی ہے۔",
+    practicalImportanceRomanUr: "One-wheeling motorcycle seizure and FIR under Sec 99 MVO / 279 PPC.",
+    punishment: "Imprisonment up to 6 months, fine up to Rs. 10,000, or both.",
+    punishmentUr: "چھ ماہ تک قید، ۱۰ ہزار روپے تک جرمانہ، یا دونوں۔",
+    bailable: true,
+    cognizable: true,
+    compoundable: false,
+    keyPoints: [
+      "Motorcycle one-wheeling is treated as a cognizable non-bailable offense under provincial amendments.",
+      "Police can seize the motorcycle/vehicle on the spot.",
+      "Repeated offenders face cancellation of driving license."
+    ],
+    keyPointsUr: [
+      "ون ویلنگ صوبائی ترمیمات کے تحت قابلِ دست اندازی جرم ہے۔",
+      "پولیس موقع پر موٹر سائیکل یا گاڑی تحویل میں لے سکتی ہے۔",
+      "بار بار خلاف ورزی پر لائسنس ہمیشہ کے لیے منسوخ کر دیا جاتا ہے۔"
+    ],
+    relatedSections: ["ppc-sec-279", "mvo-sec-27"],
+    relatedGuides: ["services-traffic", "services-licence"],
+    officialSourceReference: "Motor Vehicles Ordinance 1965, Section 99.",
+    applicableScope: "Whole of Pakistan",
+    applicableScopeUr: "پورا پاکستان",
+    version: "2026.1",
+    lastVerified: "2026-03-01",
+    lastUpdated: "2026-03-01",
+    keywords: [
+      "section 99 mvo rash driving", "one wheeling fine and jail pakistan", "dangerous driving law pakistan", "motorcycle stunt law", "traffic police vehicle seizure",
+      "ون ویلنگ کی سزا", "خطرناک ڈرائیونگ چالان", "موٹر سائیکل ضبطی", "تیز رفتاری چالان", "one wheeling fir"
+    ]
+  },
+
+  {
+    id: "nhso-2000-sec-45",
+    actName: "National Highways Safety Ordinance 2000",
+    actNameUr: "نیشنل ہائی ویز سیفٹی آرڈیننس ۲۰۰۰",
+    actNameRomanUr: "National Highways Safety Ordinance 2000",
+    type: "traffic",
+    section: "Section 45 & 12th Schedule NHSO 2000",
+    sectionUr: "دفعہ 45 و 12واں شیڈول NHSO 2000",
+    sectionRomanUr: "Section 45 NHSO - Motorway & Expressway Violations",
+    title: "Speed Limits, E-Challan & Motorway Traffic Violations",
+    titleUr: "موٹروے اور نیشنل ہائی وے پر تیز رفتاری اور ای چالان (E-Challan) کا قانون",
+    titleRomanUr: "Motorway Speed Limits Aur E-Challan Ka Qanooni Rules",
+    parentSection: "services",
+    purpose: "To regulate traffic speed limits, lane discipline, seat-belt enforcement, and e-challans on Motorways (M-1 to M-16) and National Highways.",
+    purposeUr: "موٹرویز اور نیشنل ہائی ویز پر تیز رفتاری، لین کی خلاف ورزی، اور آن لائن ای چالاننگ کا باقاعدہ نظام قائم کرنا۔",
+    purposeRomanUr: "Motorway speed limit, lane violation aur NHMP e-challan rule.",
+    legalText: "National Highways and Motorway Police (NHMP) is empowered to issue automated and manual fine challans for speeding, lane violation, phone use while driving, and non-use of seat belts as prescribed under the 12th Schedule of NHSO 2000.",
+    legalTextUr: "نیشنل ہائی ویز اینڈ موٹروے پولیس (NHMP) کو موٹروے آرڈیننس ۲۰۰۰ کے ۱۲ ویں شیڈول کے تحت تیز رفتاری، لین کی خلاف ورزی اور فون کے استعمال پر ای چالان جاری کرنے کا قانونی اختیار حاصل ہے۔",
+    description: "Governs Motorway & Highway safety regulations managed by NHMP. Covers speed cameras, M-Tag requirements, and heavy vehicle axle load limits.",
+    descriptionUr: "موٹروے پولیس کے اختیارات، ایم ٹیگ (M-Tag) کی لازمی شرط اور تیز رفتاری کے ای چالان کے قواعد۔",
+    descriptionRomanUr: "NHMP Motorway e-challan, speed camera aur M-Tag compulsory registration.",
+    practicalImportance: "M-Tag registration is mandatory for entry on Motorways. Unpaid e-challans can restrict vehicle transfer and registration renewal at Excise Departments.",
+    practicalImportanceUr: "موٹروے پر سفر کے لیے ایم ٹیگ ضروری ہے۔ غیر ادا شدہ چالان کی صورت میں یکسائز میں گاڑی ٹرانسفر بلاک ہو سکتی ہے۔",
+    practicalImportanceRomanUr: "M-Tag requirement and excise blockage for unpaid Motorway e-challan.",
+    punishment: "Fines ranging from Rs. 1,000 to Rs. 5,000 per violation plus point deductions on driving records.",
+    punishmentUr: "۱,۰۰۰ سے ۵,۰۰۰ روپے تک چالان جرمانہ اور لائسنس پوائنٹس کٹوتی۔",
+    bailable: true,
+    cognizable: false,
+    compoundable: true,
+    keyPoints: [
+      "Speed limits: 120 km/h for LTV on motorways, 100 km/h for HTV.",
+      "Automated speed cameras capture vehicle registration plate for instant digital challan.",
+      "Payable online via 1Bill, EasyPaisa, JazzCash, or bank apps."
+    ],
+    keyPointsUr: [
+      "اسپیڈ لمٹ: ایل ٹی وی کے لیے ۱۲۰ کلومیٹر فی گھنٹہ اور ایچ ٹی وی کے لیے ۱۰۰ کلومیٹر فی گھنٹہ۔",
+      "آٹو میٹڈ اسپیڈ کیمرے نمبر پلیٹ کی تصویر لے کر فوری ای چالان بھیجتے ہیں۔",
+      "آن لائن بینکنگ، ایزی پیسہ، اور جاز کیش سے ادا کیا جا سکتا ہے۔"
+    ],
+    relatedSections: ["mvo-sec-27", "mvo-sec-99"],
+    relatedGuides: ["services-traffic", "services-licence"],
+    officialSourceReference: "National Highways Safety Ordinance 2000 (Ordinance XL of 2000), Section 45 & 12th Schedule.",
+    applicableScope: "Motorways & National Highways of Pakistan (NHMP)",
+    applicableScopeUr: "پاکستان کی تمام موٹرویز اور نیشنل ہائی ویز (موٹروے پولیس)",
+    version: "2026.1",
+    lastVerified: "2026-03-01",
+    lastUpdated: "2026-03-01",
+    keywords: [
+      "nhso 2000 section 45", "motorway speed limit fine pakistan", "nhmp e-challan online check", "m-tag motorway mandatory rule", "motorway fine schedule",
+      "موٹروے چالان", "ایچ ایم پی ای چالان", "ایم ٹیگ موٹروے", "موٹروے اسپیڈ لمٹ", "motorway police fine"
+    ]
+  }
+];

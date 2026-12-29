@@ -1,0 +1,162 @@
+import { LegalStatute } from "../legalDatabase";
+
+export const prisonRulesStatutesData: LegalStatute[] = [
+  {
+    id: "prison-rule-140",
+    actName: "Pakistan Prison Rules 1978 (Jail Manual)",
+    actNameUr: "پاکستان پرزن رولز ۱۹۷۸ (جیل مینوئل)",
+    actNameRomanUr: "Pakistan Prison Rules 1978 (Jail Manual)",
+    type: "prison",
+    section: "Rule 140 Prison Rules",
+    sectionUr: "رول 140 پرزن رولز",
+    sectionRomanUr: "Rule 140 - Juvenile Prisoners Rights",
+    title: "Juvenile Prisoners Custody & Protection",
+    titleUr: "نابالغ و کمسن قیدیوں کی دیکھ بھال اور علیحدہ حراست",
+    titleRomanUr: "Kamsin / Juvenile Qaidiyon Ke Huqooq Aur Alag Jail",
+    parentSection: "court",
+    purpose: "To mandate separate detention facilities (Borstal Institutions) and educational reformation for juvenile offenders under 18.",
+    purposeUr: "۱۸ سال سے کم عمر کے بچوں کو بالغ قیدیوں سے بالکل الگ (بورسScript یا کمسن جیلوں) میں رکھنے اور تعلیم و اصلاح فراہم کرنے کا حکم دینا۔",
+    purposeRomanUr: "18 saal se kam umar bacho ko alag borstal jail mein rakhne ka qanoon.",
+    legalText: "Juvenile prisoners under eighteen years of age shall be strictly segregated from adult prisoners at all times, both during day and night. They shall be kept in Youthful Offenders Wards or Borstal Institutions and provided with education and vocational training.",
+    legalTextUr: "۱۸ سال سے کم عمر کے کمسن قیدیوں کو ہر وقت بالغ قیدیوں سے مکمل طور پر الگ رکھا جائے گا۔ انہیں بورسScript اداروں یا یوتھ وارڈز میں رکھا جائے گا اور تعلیمی و فنی تربیت دی جائے گی۔",
+    description: "Statutory jail rule prohibiting keeping minors with adult convicts. Mandates education, counseling, and vocational training.",
+    descriptionUr: "نابالغوں کو بالغ مجرموں کے ساتھ رکھنے پر قدغن۔ تعلیمی اور فنی تعلیم کی فراہمی لازمی ہے۔",
+    descriptionRomanUr: "Kam umar bacho ko baligh qaidiyon ke sath na rakhne ka jail rule.",
+    practicalImportance: "Lawyers can petition the Sessions Judge or High Court for immediate transfer of a juvenile suspect from central jail to Borstal jail upon age verification.",
+    practicalImportanceUr: "عمر کی تصدیق کی صورت میں وکیلِ صفائی کمسن قیدی کو سینٹرل جیل سے بورسسٹل جیل منتقل کروا سکتا ہے۔",
+    practicalImportanceRomanUr: "Transfer of minor accused from central jail to borstal institution under Rule 140.",
+    punishment: "Human Rights & Custodial Standard.",
+    punishmentUr: "حراستی انسانی حقوق کا معیار۔",
+    bailable: true,
+    cognizable: true,
+    compoundable: false,
+    keyPoints: [
+      "Strict prohibition against housing minors in adult barracks.",
+      "Requires medical verification of age (Bone Ossification Test) if birth document is contested.",
+      "Aligned with Juvenile Justice System Act 2018 (JJSA)."
+    ],
+    keyPointsUr: [
+      "کمسن قیدیوں کو بالغ بیرکوں میں رکھنے پر مکمل ممانعت۔",
+      "عمر پر تنازعے کی صورت میں میڈیکل بورڈ (بون ٹیسٹ) کے ذریعے عمر کا تعین۔",
+      "جووینائل جسٹس سسٹم ایکٹ 2018 کے ساتھ ہم آہنگ۔"
+    ],
+    relatedSections: ["crpc-sec-497"],
+    relatedGuides: ["court-process", "arrest"],
+    officialSourceReference: "Pakistan Prison Rules 1978, Rule 140 & Juvenile Justice System Act 2018.",
+    applicableScope: "All Prisons & Jails in Pakistan",
+    applicableScopeUr: "پاکستان کی تمام جیلیں و سنٹرل جیلز",
+    version: "2026.1",
+    lastVerified: "2026-03-01",
+    lastUpdated: "2026-03-01",
+    keywords: [
+      "rule 140 prison rules", "juvenile jail manual pakistan", "borstal institution transfer", "minor prisoner rights jail", "bone test age verification",
+      "کمسن قیدی کے حقوق", "بورسسٹل جیل", "جیل مینوئل رول 140", "نابالغ قیدی انتقال", "juvenile justice jail"
+    ]
+  },
+
+  {
+    id: "prison-rule-215",
+    actName: "Pakistan Prison Rules 1978 (Jail Manual)",
+    actNameUr: "پاکستان پرزن رولز ۱۹۷۸ (جیل مینوئل)",
+    actNameRomanUr: "Pakistan Prison Rules 1978 (Jail Manual)",
+    type: "prison",
+    section: "Rule 215 Prison Rules",
+    sectionUr: "رول 215 پرزن رولز",
+    sectionRomanUr: "Rule 215 - Female Prisoners Protection",
+    title: "Female Prisoners Management & Motherhood Protection",
+    titleUr: "خواتین قیدیوں کے حقوق اور شیرخوار بچوں کی دیکھ بھال",
+    titleRomanUr: "Khawateen Qaidiyon Ke Huqooq Aur Doodh Pite Bachon Ki Hifazat",
+    parentSection: "court",
+    purpose: "To guarantee safety, female wardens, medical care, and nursery accommodation for pregnant prisoners or mothers with infants under 6 years.",
+    purposeUr: "خواتین قیدیوں، حاملہ قیدیوں اور ۶ سال سے کم عمر بچوں والی ماؤں کے لیے لیڈی وارڈنز، نرسری اور طبی سہولیات فراہم کرنا۔",
+    purposeRomanUr: "Khatoon qaidiyon aur unke chote bacho ke qanooni huqooq.",
+    legalText: "Female prisoners shall be kept in a separate ward entirely isolated from male prisoners, under the sole charge of female warders and officers. Children under six years of age may remain with their mothers in prison and shall be provided adequate food, clothing and medical care.",
+    legalTextUr: "خواتین قیدیوں کو مرد قیدیوں سے بالکل الگ وارڈ میں رکھا جائے گا، جن کی نگرانی صرف لیڈی وارڈنز کریں گی۔ چھ سال سے کم عمر کے بچے اپنی ماؤں کے ساتھ رہ سکتے ہیں اور ان کی خوراک و علاج کی ذمہ داری حکومت کی ہوگی۔",
+    description: "Protection of female inmates. Female wardens, isolation from male quarters, and child support up to age 6.",
+    descriptionUr: "خواتین قیدیوں کا تحفظ۔ لیڈی پولیس عملہ، الگ بیرک اور ۶ سال تک کے بچوں کی دیکھ بھال۔",
+    descriptionRomanUr: "Khawateen qaidiyon aur bacho ke liye jail ke khas usool.",
+    practicalImportance: "Guarantees that a mother in prison can keep her child up to age 6 with complete medical and nutritional care provided by prison administration.",
+    practicalImportanceUr: "شیرخوار بچوں کو 6 سال کی عمر تک ماں کے ساتھ جیل میں رکھنے کا آئینی اور قانونی حق۔",
+    practicalImportanceRomanUr: "Infant child custody with mother in jail up to 6 years.",
+    punishment: "Custodial Gender Protection Standard.",
+    punishmentUr: "صنفی حراستی تحفظ کا قانون۔",
+    bailable: true,
+    cognizable: true,
+    compoundable: false,
+    keyPoints: [
+      "Male officers/wardens strictly forbidden from entering female wards without female staff presence.",
+      "Free medical checkups for pregnant inmates and full nutrition for infants up to 6 years.",
+      "Direct legal protection under Prison Rules and Supreme Court human rights directives."
+    ],
+    keyPointsUr: [
+      "مرد عملے کا خواتین وارڈز میں لیڈی عملے کے بغیر داخلہ مکمل ممنوع ہے۔",
+      "حاملہ خواتین کا مفت علاج اور ۶ سال تک کے بچوں کے لیے مکمل غذائیت۔",
+      "سپریم کورٹ کی انسانی حقوق کی ہدایات کی تعمیل۔"
+    ],
+    relatedSections: ["crpc-sec-497"],
+    relatedGuides: ["court-process", "arrest"],
+    officialSourceReference: "Pakistan Prison Rules 1978, Rule 215.",
+    applicableScope: "All Female Wards in Pakistani Jails",
+    applicableScopeUr: "پاکستان کی جیلوں میں خواتین وارڈز",
+    version: "2026.1",
+    lastVerified: "2026-03-01",
+    lastUpdated: "2026-03-01",
+    keywords: [
+      "rule 215 prison rules", "female prisoner rights pakistan", "infant child with mother jail", "lady warden jail manual", "female jail ward rules",
+      "خواتین قیدی حقوق", "جیل میں بچہ رکھنا", "لیڈی وارڈن", "جیل مینوئل رول 215", "female inmate child rights"
+    ]
+  },
+
+  {
+    id: "prison-rule-544",
+    actName: "Pakistan Prison Rules 1978 (Jail Manual)",
+    actNameUr: "پاکستان پرزن رولز ۱۹۷۸ (جیل مینوئل)",
+    actNameRomanUr: "Pakistan Prison Rules 1978 (Jail Manual)",
+    type: "prison",
+    section: "Rule 544 & Chapter 8 Prison Rules",
+    sectionUr: "رول 544 و باب 8 پرزن رولز",
+    sectionRomanUr: "Rule 544 - Jail Remissions (Saza Mein Kami)",
+    title: "Remission System & Sentence Reductions for Prisoners",
+    titleUr: "قیدیوں کی سزا میں قانونی کمی (معافی / Remission System)",
+    titleRomanUr: "Qaidiyon Ki Saza Mein Kami Aur Jail Maafi Rules",
+    parentSection: "court",
+    purpose: "To provide statutory criteria for reducing prison sentences through good conduct, educational achievement (Qur'an/Degrees), blood donation, and presidential/eid remissions.",
+    purposeUr: "حسنِ اخلاق، تعلیمی ڈگریوں، قرآن پاک حفظ/ناظرہ، خون کے عطیہ اور صدر مملکت کی عید پر معافیوں کے ذریعے قید میں قانونی کمی فراہم کرنا۔",
+    purposeRomanUr: "Jail mein saza kam karwane (remission) ka official tareeqa.",
+    legalText: "Remissions of sentence may be granted to convicted prisoners for good conduct, passing educational examinations (Matric, BA, Hafiz-e-Quran, Darse Nizami), blood donation, and special remissions announced by the President or Provincial Government on National Days and Eid.",
+    legalTextUr: "قیدیوں کو اچھے چال چلن، تعلیمی امتحانات (میٹرک، بی اے، حفظِ قرآن)، عطیہ خون، اور عید و قومی ایام پر صدارتی یا صوبائی حکومت کے اعلانات کے تحت سزا میں معافی دی جائے گی۔",
+    description: "Statutory framework for calculating prison sentence reductions (Saza Maafi) in Jail Manual.",
+    descriptionUr: "جیل میں سزا کی معافی کا باقاعدہ حساب کتاب اور کریڈٹ سسٹم۔",
+    descriptionRomanUr: "Saza mein kami, Hafiz-e-Quran remission aur Eid maafi rules.",
+    practicalImportance: "Passing Matric/FA/BA or completing Hafiz-e-Quran grants official sentence reduction ranging from 6 months to 2 years, speeding up early release.",
+    practicalImportanceUr: "حفظِ قرآن یا اعلیٰ تعلیم پر ۶ ماہ سے ۲ سال تک کی سزا معاف ہوتی ہے جس سے قیدی کی قبل از وقت رہائی ممکن ہوتی ہے۔",
+    practicalImportanceRomanUr: "Hafiz Quran jail remission certificate for early release.",
+    punishment: "Sentence Reduction Benefit.",
+    punishmentUr: "سزا میں رعاتی فائدے کا قانون۔",
+    bailable: true,
+    cognizable: true,
+    compoundable: false,
+    keyPoints: [
+      "Good Conduct Remission: Earned monthly based on jail discipline.",
+      "Educational Remission: 6 months to 2 years for passing recognized exams or Hafiz-e-Quran.",
+      "Special Remission: Announced by President/Governors on 14th August, Eid-ul-Fitr, Eid-ul-Adha."
+    ],
+    keyPointsUr: [
+      "حسنِ اخلاق معافی: جیل ضوابط کی پابندی پر ماہانہ بنیادوں پر ملتی ہے۔",
+      "تعلیمی معافی: امتحان یا حفظِ قرآن پر ۶ ماہ سے ۲ سال تک معافی۔",
+      "خصوصی معافی: ۱۴ اگست اور عیدین پر صدر یا گورنر کی جانب سے۔"
+    ],
+    relatedSections: ["crpc-sec-401", "crpc-sec-402"],
+    relatedGuides: ["court-process"],
+    officialSourceReference: "Pakistan Prison Rules 1978, Chapter VIII (Remission System), Rule 544.",
+    applicableScope: "Convicted Prisoners across all Jails in Pakistan",
+    applicableScopeUr: "پاکستان کے تمام سزا یافتہ قیدی",
+    version: "2026.1",
+    lastVerified: "2026-03-01",
+    lastUpdated: "2026-03-01",
+    keywords: [
+      "rule 544 prison rules", "jail remission rules pakistan", "saza mein maafi hafiz quran", "eid jail remission presidential", "jail manual sentence reduction",
+      "سزا میں معافی", "حفظ قرآن سزا معافی", "صدارتی معافی عید", "جیل مینوئل معافی", "jail remission calculation"
+    ]
+  }
+];
